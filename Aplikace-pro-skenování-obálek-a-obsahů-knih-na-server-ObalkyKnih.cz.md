@@ -1,0 +1,1 @@
+Podrobnosti o aplikaci najdete na http://obalkyknih.cz/obalkyknih-scanner
