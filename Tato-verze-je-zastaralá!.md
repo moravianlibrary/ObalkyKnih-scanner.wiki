@@ -1,0 +1,1 @@
+Podrobnosti o aplikaci najdete na http://obalkyknih.cz/obalkyknih-scanner a aktuální zdrojové kódy na https://github.com/cbvk/obalkyknih
